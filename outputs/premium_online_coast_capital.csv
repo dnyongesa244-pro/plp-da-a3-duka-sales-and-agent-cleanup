@@ -1,105 +1,84 @@
-order_id,order_date,branch,product,units,unit_price,channel,revenue,month,weekday,is_weekend,price_band
-DU00001,2026-04-02,Nairobi CBD,Smartphone,1,35000,Online,35000,April,Thursday,False,Premium
-DU00008,2026-04-15,Nairobi CBD,Smartphone,1,35000,Online,35000,April,Wednesday,False,Premium
-DU00024,2026-02-25,Mombasa,Laptop,1,72000,Online,72000,February,Wednesday,False,Premium
-DU00061,2026-03-14,Nairobi CBD,Tablet,2,28000,Online,56000,March,Saturday,True,Premium
-DU00062,2026-02-18,Mombasa,Smartphone,1,35000,Online,35000,February,Wednesday,False,Premium
-DU00063,2026-04-29,Nairobi CBD,Tablet,1,28000,Online,28000,April,Wednesday,False,Premium
-DU00102,2026-01-10,Nairobi CBD,Smartphone,1,35000,Online,35000,January,Saturday,True,Premium
-DU00120,2026-03-22,Mombasa,Tablet,2,28000,Online,56000,March,Sunday,True,Premium
-DU00142,2026-01-03,Nairobi CBD,Tablet,1,28000,Online,28000,January,Saturday,True,Premium
-DU00144,2026-06-02,Nairobi CBD,Smartphone,1,35000,Online,35000,June,Tuesday,False,Premium
-DU00148,2026-05-28,Mombasa,Smartphone,1,35000,Online,35000,May,Thursday,False,Premium
-DU00163,2026-04-17,Mombasa,Smartphone,1,35000,Online,35000,April,Friday,False,Premium
-DU00169,2026-01-29,Nairobi West,Laptop,1,72000,Online,72000,January,Thursday,False,Premium
-DU00171,2026-05-13,Nairobi CBD,Smartphone,1,35000,Online,35000,May,Wednesday,False,Premium
-DU00172,2026-04-19,Mombasa,Smartphone,1,35000,Online,35000,April,Sunday,True,Premium
-DU00176,2026-02-23,Nairobi West,Laptop,3,72000,Online,216000,February,Monday,False,Premium
-DU00178,2026-01-30,Mombasa,Smartphone,1,35000,Online,35000,January,Friday,False,Premium
-DU00180,2026-05-18,Nairobi West,Smartphone,3,35000,Online,105000,May,Monday,False,Premium
-DU00190,2026-02-01,Nairobi CBD,Smartphone,1,35000,Online,35000,February,Sunday,True,Premium
-DU00193,2026-03-14,Nairobi CBD,Tablet,1,28000,Online,28000,March,Saturday,True,Premium
-DU00235,2026-05-13,Nairobi West,Tablet,2,28000,Online,56000,May,Wednesday,False,Premium
-DU00236,2026-03-19,Mombasa,Smartphone,1,35000,Online,35000,March,Thursday,False,Premium
-DU00237,2026-01-06,Nairobi West,Smartphone,1,35000,Online,35000,January,Tuesday,False,Premium
-DU00239,2026-06-13,Nairobi CBD,Smartphone,1,35000,Online,35000,June,Saturday,True,Premium
-DU00250,2026-02-12,Nairobi CBD,Smartphone,1,35000,Online,35000,February,Thursday,False,Premium
-DU00279,2026-01-19,Mombasa,Smartphone,1,35000,Online,35000,January,Monday,False,Premium
-DU00280,2026-02-24,Nairobi CBD,Tablet,1,28000,Online,28000,February,Tuesday,False,Premium
-DU00292,2026-05-07,Nairobi West,Smartphone,1,35000,Online,35000,May,Thursday,False,Premium
-DU00302,2026-03-23,Nairobi CBD,Smartphone,1,35000,Online,35000,March,Monday,False,Premium
-DU00306,2026-05-07,Nairobi West,Smartphone,1,35000,Online,35000,May,Thursday,False,Premium
-DU00317,2026-06-28,Nairobi CBD,Tablet,2,28000,Online,56000,June,Sunday,True,Premium
-DU00320,2026-03-24,Nairobi West,Laptop,1,72000,Online,72000,March,Tuesday,False,Premium
-DU00325,2026-01-26,Nairobi CBD,Tablet,1,28000,Online,28000,January,Monday,False,Premium
-DU00336,2026-06-19,Mombasa,Tablet,1,28000,Online,28000,June,Friday,False,Premium
-DU00347,2026-05-12,Nairobi West,Tablet,2,28000,Online,56000,May,Tuesday,False,Premium
-DU00348,2026-03-12,Nairobi CBD,Smartphone,3,35000,Online,105000,March,Thursday,False,Premium
-DU00355,2026-01-28,Nairobi CBD,Laptop,1,72000,Online,72000,January,Wednesday,False,Premium
-DU00368,2026-04-05,Mombasa,Laptop,1,72000,Online,72000,April,Sunday,True,Premium
-DU00379,2026-03-12,Mombasa,Smartphone,1,35000,Online,35000,March,Thursday,False,Premium
-DU00382,2026-03-09,Nairobi CBD,Tablet,2,28000,Online,56000,March,Monday,False,Premium
-DU00392,2026-05-24,Nairobi CBD,Smartphone,1,35000,Online,35000,May,Sunday,True,Premium
-DU00401,2026-06-20,Mombasa,Smartphone,4,35000,Online,140000,June,Saturday,True,Premium
-DU00404,2026-03-25,Nairobi CBD,Laptop,1,72000,Online,72000,March,Wednesday,False,Premium
-DU00405,2026-04-24,Mombasa,Laptop,2,72000,Online,144000,April,Friday,False,Premium
-DU00409,2026-06-26,Nairobi West,Laptop,2,72000,Online,144000,June,Friday,False,Premium
-DU00411,2026-01-04,Nairobi West,Smartphone,1,35000,Online,35000,January,Sunday,True,Premium
-DU00419,2026-05-30,Nairobi West,Laptop,1,72000,Online,72000,May,Saturday,True,Premium
-DU00426,2026-04-11,Mombasa,Smartphone,2,35000,Online,70000,April,Saturday,True,Premium
-DU00427,2026-06-16,Mombasa,Smartphone,3,35000,Online,105000,June,Tuesday,False,Premium
-DU00428,2026-01-13,Nairobi CBD,Laptop,1,72000,Online,72000,January,Tuesday,False,Premium
-DU00435,2026-05-14,Nairobi West,Laptop,1,72000,Online,72000,May,Thursday,False,Premium
-DU00436,2026-02-22,Nairobi West,Smartphone,4,35000,Online,140000,February,Sunday,True,Premium
-DU00438,2026-06-10,Nairobi West,Smartphone,1,35000,Online,35000,June,Wednesday,False,Premium
-DU00440,2026-02-25,Mombasa,Tablet,1,28000,Online,28000,February,Wednesday,False,Premium
-DU00464,2026-06-21,Nairobi CBD,Tablet,1,28000,Online,28000,June,Sunday,True,Premium
-DU00483,2026-01-28,Nairobi West,Smartphone,1,35000,Online,35000,January,Wednesday,False,Premium
-DU00499,2026-04-05,Nairobi CBD,Laptop,1,72000,Online,72000,April,Sunday,True,Premium
-DU00536,2026-03-15,Nairobi West,Smartphone,2,35000,Online,70000,March,Sunday,True,Premium
-DU00544,2026-01-14,Nairobi CBD,Laptop,2,72000,Online,144000,January,Wednesday,False,Premium
-DU00552,2026-05-09,Mombasa,Laptop,3,72000,Online,216000,May,Saturday,True,Premium
-DU00559,2026-01-14,Mombasa,Tablet,1,28000,Online,28000,January,Wednesday,False,Premium
-DU00576,2026-02-16,Mombasa,Smartphone,1,35000,Online,35000,February,Monday,False,Premium
-DU00590,2026-04-20,Mombasa,Tablet,1,28000,Online,28000,April,Monday,False,Premium
-DU00594,2026-02-11,Mombasa,Smartphone,1,35000,Online,35000,February,Wednesday,False,Premium
-DU00595,2026-06-29,Nairobi CBD,Smartphone,1,35000,Online,35000,June,Monday,False,Premium
-DU00617,2026-05-02,Nairobi CBD,Tablet,1,28000,Online,28000,May,Saturday,True,Premium
-DU00642,2026-03-04,Nairobi CBD,Tablet,1,28000,Online,28000,March,Wednesday,False,Premium
-DU00653,2026-01-06,Nairobi CBD,Tablet,2,28000,Online,56000,January,Tuesday,False,Premium
-DU00656,2026-06-24,Nairobi CBD,Smartphone,4,35000,Online,140000,June,Wednesday,False,Premium
-DU00675,2026-04-17,Nairobi West,Tablet,1,28000,Online,28000,April,Friday,False,Premium
-DU00676,2026-04-02,Nairobi West,Laptop,3,72000,Online,216000,April,Thursday,False,Premium
-DU00679,2026-05-26,Nairobi West,Laptop,1,72000,Online,72000,May,Tuesday,False,Premium
-DU00680,2026-02-16,Nairobi West,Laptop,1,72000,Online,72000,February,Monday,False,Premium
-DU00681,2026-03-12,Mombasa,Smartphone,1,35000,Online,35000,March,Thursday,False,Premium
-DU00716,2026-03-11,Nairobi CBD,Tablet,2,28000,Online,56000,March,Wednesday,False,Premium
-DU00720,2026-05-20,Nairobi CBD,Laptop,2,72000,Online,144000,May,Wednesday,False,Premium
-DU00730,2026-04-24,Nairobi CBD,Tablet,2,28000,Online,56000,April,Friday,False,Premium
-DU00735,2026-05-30,Nairobi CBD,Smartphone,3,35000,Online,105000,May,Saturday,True,Premium
-DU00736,2026-01-22,Nairobi CBD,Tablet,2,28000,Online,56000,January,Thursday,False,Premium
-DU00754,2026-04-27,Nairobi West,Smartphone,1,35000,Online,35000,April,Monday,False,Premium
-DU00766,2026-06-15,Nairobi West,Tablet,1,28000,Online,28000,June,Monday,False,Premium
-DU00769,2026-04-26,Mombasa,Laptop,1,72000,Online,72000,April,Sunday,True,Premium
-DU00791,2026-05-04,Nairobi West,Laptop,1,72000,Online,72000,May,Monday,False,Premium
-DU00836,2026-03-03,Mombasa,Laptop,1,72000,Online,72000,March,Tuesday,False,Premium
-DU00838,2026-06-06,Nairobi CBD,Laptop,1,72000,Online,72000,June,Saturday,True,Premium
-DU00844,2026-03-27,Mombasa,Smartphone,1,35000,Online,35000,March,Friday,False,Premium
-DU00848,2026-06-08,Nairobi CBD,Tablet,1,28000,Online,28000,June,Monday,False,Premium
-DU00850,2026-04-02,Nairobi CBD,Laptop,1,72000,Online,72000,April,Thursday,False,Premium
-DU00860,2026-06-12,Mombasa,Tablet,1,28000,Online,28000,June,Friday,False,Premium
-DU00876,2026-01-13,Nairobi West,Tablet,1,28000,Online,28000,January,Tuesday,False,Premium
-DU00877,2026-06-28,Nairobi West,Laptop,1,72000,Online,72000,June,Sunday,True,Premium
-DU00887,2026-03-22,Nairobi CBD,Tablet,2,28000,Online,56000,March,Sunday,True,Premium
-DU00888,2026-06-13,Nairobi West,Smartphone,1,35000,Online,35000,June,Saturday,True,Premium
-DU00907,2026-05-28,Nairobi West,Laptop,1,72000,Online,72000,May,Thursday,False,Premium
-DU00945,2026-06-25,Nairobi CBD,Laptop,1,72000,Online,72000,June,Thursday,False,Premium
-DU00946,2026-02-09,Nairobi West,Smartphone,1,35000,Online,35000,February,Monday,False,Premium
-DU00952,2026-03-25,Mombasa,Smartphone,2,35000,Online,70000,March,Wednesday,False,Premium
-DU00960,2026-01-12,Nairobi CBD,Smartphone,1,35000,Online,35000,January,Monday,False,Premium
-DU00963,2026-04-04,Mombasa,Laptop,1,72000,Online,72000,April,Saturday,True,Premium
-DU00967,2026-03-16,Nairobi West,Tablet,1,28000,Online,28000,March,Monday,False,Premium
-DU00971,2026-04-26,Nairobi West,Smartphone,2,35000,Online,70000,April,Sunday,True,Premium
-DU00987,2026-06-21,Nairobi CBD,Smartphone,2,35000,Online,70000,June,Sunday,True,Premium
-DU00995,2026-04-26,Nairobi West,Smartphone,1,35000,Online,35000,April,Sunday,True,Premium
-DU01000,2026-05-25,Mombasa,Tablet,1,28000,Online,28000,May,Monday,False,Premium
+order_id,order_date,branch,product,quantity,channel,unit_price,revenue,month,price_band
+1007,2026-01-15,Nairobi,Laptop,2,Online,65000,130000,2026-01,Premium
+1014,2026-06-12,Nairobi,Tablet,3,Online,28000,84000,2026-06,Premium
+1033,2026-04-29,Nairobi,Laptop,2,Online,65000,130000,2026-04,Premium
+1036,2026-03-02,Nairobi,Laptop,4,Online,65000,260000,2026-03,Premium
+1040,2026-02-10,Mombasa,Laptop,5,Online,65000,325000,2026-02,Premium
+1049,2026-03-25,Mombasa,Tablet,1,Online,28000,28000,2026-03,Premium
+1059,2026-04-30,Mombasa,Laptop,1,Online,65000,65000,2026-04,Premium
+1078,2026-06-12,Nairobi,Tablet,2,Online,28000,56000,2026-06,Premium
+1083,2026-03-16,Nairobi,Tablet,3,Online,28000,84000,2026-03,Premium
+1104,2026-03-08,Mombasa,Laptop,3,Online,65000,195000,2026-03,Premium
+1106,2026-03-17,Mombasa,Laptop,4,Online,65000,260000,2026-03,Premium
+1108,2026-03-31,Nairobi,Tablet,3,Online,28000,84000,2026-03,Premium
+1131,2026-03-21,Nairobi,Tablet,3,Online,28000,84000,2026-03,Premium
+1142,2026-04-13,Mombasa,Tablet,1,Online,28000,28000,2026-04,Premium
+1150,2026-06-09,Nairobi,Tablet,5,Online,28000,140000,2026-06,Premium
+1153,2026-02-23,Mombasa,Laptop,5,Online,65000,325000,2026-02,Premium
+1174,2026-03-30,Mombasa,Tablet,3,Online,28000,84000,2026-03,Premium
+1188,2026-05-22,Mombasa,Tablet,3,Online,28000,84000,2026-05,Premium
+1194,2026-04-09,Mombasa,Tablet,2,Online,28000,56000,2026-04,Premium
+1198,2026-02-11,Mombasa,Laptop,3,Online,65000,195000,2026-02,Premium
+1215,2026-04-17,Nairobi,Tablet,4,Online,28000,112000,2026-04,Premium
+1240,2026-04-03,Nairobi,Tablet,5,Online,28000,140000,2026-04,Premium
+1242,2026-04-29,Nairobi,Laptop,2,Online,65000,130000,2026-04,Premium
+1249,2026-06-04,Mombasa,Tablet,5,Online,28000,140000,2026-06,Premium
+1252,2026-01-22,Nairobi,Tablet,5,Online,28000,140000,2026-01,Premium
+1274,2026-05-10,Mombasa,Tablet,3,Online,28000,84000,2026-05,Premium
+1278,2026-03-03,Mombasa,Laptop,3,Online,65000,195000,2026-03,Premium
+1294,2026-01-21,Nairobi,Laptop,1,Online,65000,65000,2026-01,Premium
+1323,2026-02-19,Nairobi,Tablet,2,Online,28000,56000,2026-02,Premium
+1393,2026-03-14,Nairobi,Tablet,5,Online,28000,140000,2026-03,Premium
+1409,2026-03-25,Nairobi,Laptop,1,Online,65000,65000,2026-03,Premium
+1412,2026-05-19,Nairobi,Laptop,3,Online,65000,195000,2026-05,Premium
+1415,2026-03-15,Mombasa,Tablet,2,Online,28000,56000,2026-03,Premium
+1433,2026-03-07,Nairobi,Laptop,4,Online,65000,260000,2026-03,Premium
+1437,2026-03-24,Mombasa,Laptop,1,Online,65000,65000,2026-03,Premium
+1451,2026-03-14,Mombasa,Tablet,2,Online,28000,56000,2026-03,Premium
+1464,2026-02-06,Nairobi,Laptop,2,Online,65000,130000,2026-02,Premium
+1467,2026-04-10,Mombasa,Tablet,4,Online,28000,112000,2026-04,Premium
+1468,2026-04-13,Nairobi,Tablet,5,Online,28000,140000,2026-04,Premium
+1474,2026-02-23,Nairobi,Laptop,1,Online,65000,65000,2026-02,Premium
+1475,2026-05-15,Mombasa,Tablet,3,Online,28000,84000,2026-05,Premium
+1479,2026-03-13,Nairobi,Tablet,3,Online,28000,84000,2026-03,Premium
+1531,2026-05-26,Nairobi,Laptop,2,Online,65000,130000,2026-05,Premium
+1554,2026-01-02,Mombasa,Tablet,2,Online,28000,56000,2026-01,Premium
+1555,2026-04-21,Nairobi,Tablet,3,Online,28000,84000,2026-04,Premium
+1582,2026-03-17,Mombasa,Tablet,3,Online,28000,84000,2026-03,Premium
+1587,2026-02-13,Nairobi,Tablet,3,Online,28000,84000,2026-02,Premium
+1592,2026-03-31,Nairobi,Tablet,2,Online,28000,56000,2026-03,Premium
+1601,2026-06-17,Mombasa,Tablet,3,Online,28000,84000,2026-06,Premium
+1603,2026-03-27,Nairobi,Tablet,3,Online,28000,84000,2026-03,Premium
+1619,2026-01-14,Mombasa,Tablet,3,Online,28000,84000,2026-01,Premium
+1633,2026-01-11,Mombasa,Tablet,4,Online,28000,112000,2026-01,Premium
+1648,2026-05-08,Nairobi,Laptop,1,Online,65000,65000,2026-05,Premium
+1664,2026-06-08,Nairobi,Tablet,4,Online,28000,112000,2026-06,Premium
+1680,2026-06-18,Nairobi,Laptop,2,Online,65000,130000,2026-06,Premium
+1686,2026-01-27,Nairobi,Tablet,1,Online,28000,28000,2026-01,Premium
+1691,2026-05-21,Nairobi,Laptop,5,Online,65000,325000,2026-05,Premium
+1694,2026-04-06,Nairobi,Laptop,4,Online,65000,260000,2026-04,Premium
+1697,2026-04-16,Nairobi,Laptop,3,Online,65000,195000,2026-04,Premium
+1699,2026-04-22,Nairobi,Tablet,5,Online,28000,140000,2026-04,Premium
+1702,2026-01-27,Mombasa,Tablet,2,Online,28000,56000,2026-01,Premium
+1718,2026-02-21,Nairobi,Laptop,4,Online,65000,260000,2026-02,Premium
+1721,2026-04-10,Nairobi,Laptop,4,Online,65000,260000,2026-04,Premium
+1739,2026-03-25,Mombasa,Laptop,2,Online,65000,130000,2026-03,Premium
+1740,2026-02-08,Mombasa,Tablet,2,Online,28000,56000,2026-02,Premium
+1747,2026-03-12,Mombasa,Tablet,2,Online,28000,56000,2026-03,Premium
+1772,2026-02-24,Nairobi,Tablet,5,Online,28000,140000,2026-02,Premium
+1786,2026-04-18,Mombasa,Tablet,5,Online,28000,140000,2026-04,Premium
+1817,2026-04-27,Nairobi,Tablet,3,Online,28000,84000,2026-04,Premium
+1848,2026-05-25,Nairobi,Laptop,5,Online,65000,325000,2026-05,Premium
+1851,2026-06-15,Nairobi,Tablet,1,Online,28000,28000,2026-06,Premium
+1854,2026-03-01,Nairobi,Tablet,4,Online,28000,112000,2026-03,Premium
+1870,2026-01-23,Nairobi,Laptop,4,Online,65000,260000,2026-01,Premium
+1879,2026-02-10,Nairobi,Tablet,3,Online,28000,84000,2026-02,Premium
+1914,2026-06-11,Mombasa,Laptop,1,Online,65000,65000,2026-06,Premium
+1920,2026-01-18,Nairobi,Tablet,1,Online,28000,28000,2026-01,Premium
+1939,2026-01-29,Mombasa,Tablet,5,Online,28000,140000,2026-01,Premium
+1948,2026-06-07,Mombasa,Tablet,5,Online,28000,140000,2026-06,Premium
+1964,2026-03-13,Nairobi,Laptop,1,Online,65000,65000,2026-03,Premium
+1972,2026-06-22,Nairobi,Laptop,2,Online,65000,130000,2026-06,Premium
+1987,2026-06-14,Nairobi,Tablet,3,Online,28000,84000,2026-06,Premium
+1989,2026-06-27,Mombasa,Tablet,2,Online,28000,56000,2026-06,Premium
+1998,2026-01-20,Nairobi,Laptop,3,Online,65000,195000,2026-01,Premium

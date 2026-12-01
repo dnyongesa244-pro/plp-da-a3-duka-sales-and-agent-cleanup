@@ -1,75 +1,59 @@
-# Week 3 Data Analysis Deliverables
+# PLP Data Analysis — Assignment 3: Duka Sales & Mobile Money Agent Cleanup
 
-This repository contains two reproducible analytics engagements: a half-year
-sales review for Duka Electronics and a data-quality, cleaning and reporting
-workflow for a mobile-money agent network. The sales engagement derives order
-metrics, explains branch, product, weekday/weekend and monthly performance, and
-exports a focused customer segment plus an Excel branch/channel summary. The
-agent engagement audits deliberately injected data-quality problems, cleans and
-merges the transaction extract, preserves unknown-agent transactions, and
-produces county and weekly summaries with a reusable cleaning log.
+End-to-end exploratory analysis, spreadsheet verification, modular data-cleaning pipeline, and six-dimension data quality reporting across two datasets: **Duka Electronics** (Engagement 1) and **Mobile Money Agent Network** (Engagement 2).
 
-## Executive Summary — Duka Electronics
+## Repository Structure
 
-- Across **1,000 orders**, the dataset covers January–June 2026.
-- **Nairobi CBD** led branch revenue with **KES 10,512,000** from **284 orders**.
-- **Laptops** led revenue at **KES 11,520,000**, while **smartphones** led volume
-  with **313 units**.
-- **May** was the best month at **KES 7,458,000** and **February** the weakest at
-  **KES 5,852,000**, a **27.4%** increase from the low to the high.
-- Weekend orders averaged **KES 41,702** across **302 orders**, versus **KES
-  40,567** on weekdays; weekday orders still generated more total revenue
-  (**KES 28,316,000** versus **KES 12,594,000**).
-
-## Regenerate and run
-
-Install the listed Python libraries, then generate all three source extracts:
-
-```bash
-python -m pip install -r requirements.txt
-python generate_data.py
+```text
+plp-da-a3-duka-sales-and-agent-cleanup/
+├── README.md
+├── requirements.txt
+├── duka_sales.csv
+├── duka_sales_exploration.ipynb
+├── excel/
+│   └── duka_branch_summary.xlsx
+├── outputs/
+│   └── premium_online_coast_capital.csv
+├── agents.csv
+├── agent_transactions.csv
+├── cleaning_pipeline.py
+└── agent_cleanup.ipynb
 ```
 
-`generate_data.py` uses seed **2026** for the 1,000-row `duka_sales.csv` and
-seed **44** for `agents.csv` and `agent_transactions.csv`. It recreates the
-intentionally injected agent-data issues, including duplicate transactions,
-inconsistent transaction types, missing/invalid amounts, outliers, alternate
-date separators and unknown agent IDs. These raw CSVs are generated locally
-and are intentionally not included in the submission. Each notebook also
-generates its own required input files from `generate_data.py` when they are
-missing, so it can be run directly from the project root.
+## Engagement 1: Duka Electronics (`duka_sales_exploration.ipynb`)
 
-Run either notebook from the project root after generating the CSVs:
+* **Dataset & Revenue:** `1,000` orders (`seed=2026`, `2026-01-01` to `2026-06-29`) generating **`71,792,500`** in total revenue.
+* **Derived Features:** `revenue` (`quantity * unit_price`), `month`, `weekday`, `is_weekend`, and `price_band` (`Premium` for `unit_price >= 28000`, `Value` otherwise).
+* **Key Findings:**
+  * **Top & Bottom Months:** Best month is **`2026-04`** (`13,518,300` across `167` orders) and worst month is **`2026-06`** (`10,903,400` across `162` orders), a difference of **`2,614,900`** (**`23.98%`** higher in April vs. June; **`19.34%`** lower in June vs. April; **`21.41%`** symmetric).
+  * **Branch Rankings:** Nairobi leads (`26,106,100`, `36.36%`), followed by Mombasa (`14,003,700`), Nakuru (`11,970,400`), Kisumu (`10,868,100`), and Eldoret (`8,844,200`).
+  * **Filtered Segment Export:** **`83`** Premium online orders from Nairobi (`50` orders, `6,522,000`) and Mombasa (`33` orders, `3,696,000`) totaling **`10,218,000`**, exported to `outputs/premium_online_coast_capital.csv`.
+  * **Spreadsheet Workbook:** `excel/duka_branch_summary.xlsx` reproduces branch rankings with `SUMIFS`, maps regions with `XLOOKUP`, provides a Branch × Channel PivotTable/matrix, and matches pandas totals (`71,792,500`).
 
-```bash
-jupyter nbconvert --to notebook --execute --inplace duka_sales_exploration.ipynb
-jupyter nbconvert --to notebook --execute --inplace agent_cleanup.ipynb
-```
+## Engagement 2: Mobile Money Agent Network (`cleaning_pipeline.py` & `agent_cleanup.ipynb`)
 
-The Duka notebook writes `outputs/premium_online_coast_capital.csv` and
-`excel/duka_branch_summary.xlsx`. The agent notebook writes
-`outputs/agent_transactions_clean.csv`. All generated deliverables are saved
-with their notebooks' visible results; run both notebooks top to bottom after
-restarting the kernel before submission.
+* **Inputs:** `agent_transactions.csv` (`612` raw rows via `seed=44`) and `agents.csv` (`20` registered agents `AG001`–`AG020`).
+* **Pipeline (`clean_agent_data(txns, agents)` in `cleaning_pipeline.py`):**
+  1. **Uniqueness:** Drops **`12`** duplicate `txn_id` rows (`keep="first"`), leaving **`600`** unique transactions.
+  2. **Consistency:** Standardises `txn_type` to `"Deposit"` (`373`) and `"Withdrawal"` (`227`) and parses `txn_date` (`YYYY-MM-DD` and `YYYY/MM/DD`) to `datetime64[ns]`.
+  3. **Validity & Outliers:** Coerces `amount` to numeric (`float64`), flags **`40`** IQR outliers (`1.5 × IQR` above `6,084.50` on the `580` deduplicated non-null rows) and **`5`** `250,000` transactions (`is_outlier_iqr`, `is_250k_anomaly`) without dropping rows.
+  4. **Completeness:** Imputes **`20`** missing/non-numeric `amount` values using `txn_type` group medians (`1,803.50` Deposit / `1,750.50` Withdrawal) and records `amount_imputed_flag`.
+  5. **Accuracy & Join:** Left-joins `agents.csv`, flags **`7`** deduplicated rows with unknown `agent_id` (`AG099`, `unknown_agent_flag = True`), and labels missing counties as `"Unknown"` (`2,688,596.00` total cleaned transaction value across all `600` rows).
+* **Outputs & Reporting:** Produces county-by-`txn_type` summaries, a weekly transaction-value-by-county pivot table, a step-by-step cleaning `log`, and a six-dimension Data Quality Report including Kenya Data Protection Act (2019) privacy safeguards.
 
-## Agent transaction row counts
+## Setup & How to Run
 
-The generated transaction extract has **612 rows before cleaning**. Removing
-**12 duplicate transaction IDs** leaves **600 unique transactions**. The
-cleaning pipeline retains all 600 unique transactions, including **7** that
-reference unknown agents; those rows have a missing county and are not silently
-dropped or assigned to a county.
+1. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Missing or nonnumeric amounts are median-imputed by transaction type and marked
-with `amount_imputed`. The IQR rule is used to flag—not delete or cap—
-statistical outliers. The KES 250,000 records are retained for review against
-authoritative transaction evidence.
+2. **Test the cleaning pipeline module:**
+   ```bash
+   python -c "import pandas as pd, cleaning_pipeline; df, log = cleaning_pipeline.clean_agent_data(pd.read_csv('agent_transactions.csv'), pd.read_csv('agents.csv')); print(df.shape, len(log))"
+   ```
 
-## Privacy
-
-The supplied extracts contain no customer phone numbers. If they did, phone
-numbers would be personal data under the Kenya Data Protection Act, 2019. They
-should be minimized, access-restricted, encrypted in transit and at rest, and
-excluded or masked in analysis outputs unless strictly necessary; any use or
-sharing should have a lawful basis, a defined retention period and appropriate
-data-subject safeguards.
+3. **Launch JupyterLab to inspect and run both notebooks:**
+   ```bash
+   jupyter lab
+   ```
