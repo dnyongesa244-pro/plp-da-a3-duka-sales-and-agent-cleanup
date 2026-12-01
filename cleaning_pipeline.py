@@ -122,7 +122,7 @@ def clean_agent_data(
     overall_median = amt_numeric.median()
     fill_values = group_median.fillna(overall_median)
 
-    df["amount_imputed_flag"] = missing_amt_mask.astype(bool)
+    df["amount_imputed"] = missing_amt_mask.astype(bool)
     df["amount"] = amt_numeric.where(~missing_amt_mask, other=fill_values)
     log.append(
         {
@@ -133,7 +133,7 @@ def clean_agent_data(
             "rows_affected": int(missing_amt_mask.sum()),
             "details": (
                 f"Imputed {int(missing_amt_mask.sum())} missing/invalid amounts using "
-                "txn_type median (fallback overall median); added amount_imputed_flag."
+                "txn_type median (fallback overall median); added amount_imputed."
             ),
         }
     )
@@ -152,7 +152,7 @@ def clean_agent_data(
     else:
         iqr_outlier_mask = pd.Series(False, index=df.index)
 
-    df["is_outlier_iqr"] = iqr_outlier_mask.astype(bool)
+    df["is_outlier"] = iqr_outlier_mask.astype(bool)
     df["is_250k_anomaly"] = (df["amount"] == 250000).astype(bool)
     log.append(
         {
@@ -174,7 +174,7 @@ def clean_agent_data(
     df["unknown_agent_flag"] = unknown_agent_mask.astype(bool)
 
     before_merge = len(df)
-    df = df.merge(agents, on="agent_id", how="left")
+    df = df.merge(agents, on="agent_id", how="left", validate="many_to_one")
     if "county" not in df.columns:
         df["county"] = "Unknown"
     else:
